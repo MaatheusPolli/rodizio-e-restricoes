@@ -1,1 +1,8 @@
 /docs/
+
+# Documentação interna: só README.md é versionado
+docs/
+planejamento.md
+*.md
+!README.md
+!**/README.md
